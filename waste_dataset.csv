@@ -1,0 +1,865 @@
+site,year,month,waste_type,quantity_kg,recycled
+Wadi Shab,2024,Jan,Plastic,76.95,No
+Wadi Shab,2024,Jan,Organic,57.71,No
+Wadi Shab,2024,Jan,Paper,38.48,Yes
+Wadi Shab,2024,Jan,Glass,28.86,Yes
+Wadi Shab,2024,Jan,Metal,24.05,No
+Wadi Shab,2024,Jan,Electronic,14.43,No
+Wadi Shab,2024,Feb,Plastic,102.81,Yes
+Wadi Shab,2024,Feb,Organic,77.11,No
+Wadi Shab,2024,Feb,Paper,51.4,Yes
+Wadi Shab,2024,Feb,Glass,38.55,Yes
+Wadi Shab,2024,Feb,Metal,32.13,No
+Wadi Shab,2024,Feb,Electronic,19.28,No
+Wadi Shab,2024,Mar,Plastic,98.74,Yes
+Wadi Shab,2024,Mar,Organic,74.06,No
+Wadi Shab,2024,Mar,Paper,49.37,No
+Wadi Shab,2024,Mar,Glass,37.03,No
+Wadi Shab,2024,Mar,Metal,30.86,No
+Wadi Shab,2024,Mar,Electronic,18.51,Yes
+Wadi Shab,2024,Apr,Plastic,113.93,Yes
+Wadi Shab,2024,Apr,Organic,85.45,No
+Wadi Shab,2024,Apr,Paper,56.96,Yes
+Wadi Shab,2024,Apr,Glass,42.72,No
+Wadi Shab,2024,Apr,Metal,35.6,No
+Wadi Shab,2024,Apr,Electronic,21.36,Yes
+Wadi Shab,2024,May,Plastic,142.19,No
+Wadi Shab,2024,May,Organic,106.64,No
+Wadi Shab,2024,May,Paper,71.09,Yes
+Wadi Shab,2024,May,Glass,53.32,Yes
+Wadi Shab,2024,May,Metal,44.43,Yes
+Wadi Shab,2024,May,Electronic,26.66,Yes
+Wadi Shab,2024,Jun,Plastic,141.42,No
+Wadi Shab,2024,Jun,Organic,106.06,No
+Wadi Shab,2024,Jun,Paper,70.71,No
+Wadi Shab,2024,Jun,Glass,53.03,Yes
+Wadi Shab,2024,Jun,Metal,44.19,Yes
+Wadi Shab,2024,Jun,Electronic,26.52,Yes
+Wadi Shab,2024,Jul,Plastic,109.82,Yes
+Wadi Shab,2024,Jul,Organic,82.37,No
+Wadi Shab,2024,Jul,Paper,54.91,Yes
+Wadi Shab,2024,Jul,Glass,41.18,No
+Wadi Shab,2024,Jul,Metal,34.32,Yes
+Wadi Shab,2024,Jul,Electronic,20.59,No
+Wadi Shab,2024,Aug,Plastic,113.09,No
+Wadi Shab,2024,Aug,Organic,84.82,No
+Wadi Shab,2024,Aug,Paper,56.54,No
+Wadi Shab,2024,Aug,Glass,42.41,Yes
+Wadi Shab,2024,Aug,Metal,35.34,Yes
+Wadi Shab,2024,Aug,Electronic,21.2,No
+Wadi Shab,2024,Sep,Plastic,109.86,Yes
+Wadi Shab,2024,Sep,Organic,82.39,No
+Wadi Shab,2024,Sep,Paper,54.93,Yes
+Wadi Shab,2024,Sep,Glass,41.2,Yes
+Wadi Shab,2024,Sep,Metal,34.33,Yes
+Wadi Shab,2024,Sep,Electronic,20.6,No
+Wadi Shab,2024,Oct,Plastic,174.29,Yes
+Wadi Shab,2024,Oct,Organic,130.71,No
+Wadi Shab,2024,Oct,Paper,87.14,Yes
+Wadi Shab,2024,Oct,Glass,65.36,Yes
+Wadi Shab,2024,Oct,Metal,54.46,Yes
+Wadi Shab,2024,Oct,Electronic,32.68,No
+Wadi Shab,2024,Nov,Plastic,111.4,No
+Wadi Shab,2024,Nov,Organic,83.55,No
+Wadi Shab,2024,Nov,Paper,55.7,Yes
+Wadi Shab,2024,Nov,Glass,41.77,No
+Wadi Shab,2024,Nov,Metal,34.81,Yes
+Wadi Shab,2024,Nov,Electronic,20.89,Yes
+Wadi Shab,2024,Dec,Plastic,74.63,Yes
+Wadi Shab,2024,Dec,Organic,55.97,No
+Wadi Shab,2024,Dec,Paper,37.31,Yes
+Wadi Shab,2024,Dec,Glass,27.99,Yes
+Wadi Shab,2024,Dec,Metal,23.32,Yes
+Wadi Shab,2024,Dec,Electronic,13.99,Yes
+Wadi Shab,2025,Jan,Plastic,82.41,Yes
+Wadi Shab,2025,Jan,Organic,61.81,No
+Wadi Shab,2025,Jan,Paper,41.21,No
+Wadi Shab,2025,Jan,Glass,30.91,No
+Wadi Shab,2025,Jan,Metal,25.75,Yes
+Wadi Shab,2025,Jan,Electronic,15.45,Yes
+Wadi Shab,2025,Feb,Plastic,92.85,Yes
+Wadi Shab,2025,Feb,Organic,69.64,No
+Wadi Shab,2025,Feb,Paper,46.42,No
+Wadi Shab,2025,Feb,Glass,34.82,Yes
+Wadi Shab,2025,Feb,Metal,29.02,Yes
+Wadi Shab,2025,Feb,Electronic,17.41,Yes
+Wadi Shab,2025,Mar,Plastic,100.56,Yes
+Wadi Shab,2025,Mar,Organic,75.42,No
+Wadi Shab,2025,Mar,Paper,50.28,No
+Wadi Shab,2025,Mar,Glass,37.71,No
+Wadi Shab,2025,Mar,Metal,31.42,Yes
+Wadi Shab,2025,Mar,Electronic,18.85,Yes
+Wadi Shab,2025,Apr,Plastic,128.4,No
+Wadi Shab,2025,Apr,Organic,96.3,No
+Wadi Shab,2025,Apr,Paper,64.2,Yes
+Wadi Shab,2025,Apr,Glass,48.15,No
+Wadi Shab,2025,Apr,Metal,40.12,Yes
+Wadi Shab,2025,Apr,Electronic,24.07,Yes
+Wadi Shab,2025,May,Plastic,161.55,Yes
+Wadi Shab,2025,May,Organic,121.16,No
+Wadi Shab,2025,May,Paper,80.77,Yes
+Wadi Shab,2025,May,Glass,60.58,Yes
+Wadi Shab,2025,May,Metal,50.48,No
+Wadi Shab,2025,May,Electronic,30.29,Yes
+Wadi Shab,2025,Jun,Plastic,113.9,Yes
+Wadi Shab,2025,Jun,Organic,85.43,No
+Wadi Shab,2025,Jun,Paper,56.95,Yes
+Wadi Shab,2025,Jun,Glass,42.71,No
+Wadi Shab,2025,Jun,Metal,35.59,No
+Wadi Shab,2025,Jun,Electronic,21.36,Yes
+Wadi Shab,2025,Jul,Plastic,82.85,Yes
+Wadi Shab,2025,Jul,Organic,62.14,No
+Wadi Shab,2025,Jul,Paper,41.42,Yes
+Wadi Shab,2025,Jul,Glass,31.07,Yes
+Wadi Shab,2025,Jul,Metal,25.89,No
+Wadi Shab,2025,Jul,Electronic,15.53,No
+Wadi Shab,2025,Aug,Plastic,90.42,Yes
+Wadi Shab,2025,Aug,Organic,67.82,No
+Wadi Shab,2025,Aug,Paper,45.21,Yes
+Wadi Shab,2025,Aug,Glass,33.91,Yes
+Wadi Shab,2025,Aug,Metal,28.26,Yes
+Wadi Shab,2025,Aug,Electronic,16.95,No
+Wadi Shab,2025,Sep,Plastic,165.52,Yes
+Wadi Shab,2025,Sep,Organic,124.14,No
+Wadi Shab,2025,Sep,Paper,82.76,Yes
+Wadi Shab,2025,Sep,Glass,62.07,Yes
+Wadi Shab,2025,Sep,Metal,51.73,Yes
+Wadi Shab,2025,Sep,Electronic,31.04,No
+Wadi Shab,2025,Oct,Plastic,189.34,No
+Wadi Shab,2025,Oct,Organic,142.01,No
+Wadi Shab,2025,Oct,Paper,94.67,Yes
+Wadi Shab,2025,Oct,Glass,71.0,Yes
+Wadi Shab,2025,Oct,Metal,59.17,No
+Wadi Shab,2025,Oct,Electronic,35.5,No
+Wadi Shab,2025,Nov,Plastic,98.86,Yes
+Wadi Shab,2025,Nov,Organic,74.14,No
+Wadi Shab,2025,Nov,Paper,49.43,No
+Wadi Shab,2025,Nov,Glass,37.07,Yes
+Wadi Shab,2025,Nov,Metal,30.89,Yes
+Wadi Shab,2025,Nov,Electronic,18.54,No
+Wadi Shab,2025,Dec,Plastic,93.35,No
+Wadi Shab,2025,Dec,Organic,70.01,No
+Wadi Shab,2025,Dec,Paper,46.67,Yes
+Wadi Shab,2025,Dec,Glass,35.0,Yes
+Wadi Shab,2025,Dec,Metal,29.17,Yes
+Wadi Shab,2025,Dec,Electronic,17.5,No
+Jebel Akhdar,2024,Jan,Plastic,67.07,No
+Jebel Akhdar,2024,Jan,Organic,50.3,No
+Jebel Akhdar,2024,Jan,Paper,33.53,No
+Jebel Akhdar,2024,Jan,Glass,25.15,Yes
+Jebel Akhdar,2024,Jan,Metal,20.96,Yes
+Jebel Akhdar,2024,Jan,Electronic,12.58,No
+Jebel Akhdar,2024,Feb,Plastic,80.64,Yes
+Jebel Akhdar,2024,Feb,Organic,60.48,No
+Jebel Akhdar,2024,Feb,Paper,40.32,Yes
+Jebel Akhdar,2024,Feb,Glass,30.24,No
+Jebel Akhdar,2024,Feb,Metal,25.2,No
+Jebel Akhdar,2024,Feb,Electronic,15.12,Yes
+Jebel Akhdar,2024,Mar,Plastic,105.97,Yes
+Jebel Akhdar,2024,Mar,Organic,79.48,No
+Jebel Akhdar,2024,Mar,Paper,52.99,Yes
+Jebel Akhdar,2024,Mar,Glass,39.74,Yes
+Jebel Akhdar,2024,Mar,Metal,33.12,No
+Jebel Akhdar,2024,Mar,Electronic,19.87,No
+Jebel Akhdar,2024,Apr,Plastic,98.53,Yes
+Jebel Akhdar,2024,Apr,Organic,73.9,No
+Jebel Akhdar,2024,Apr,Paper,49.27,Yes
+Jebel Akhdar,2024,Apr,Glass,36.95,Yes
+Jebel Akhdar,2024,Apr,Metal,30.79,Yes
+Jebel Akhdar,2024,Apr,Electronic,18.47,No
+Jebel Akhdar,2024,May,Plastic,123.48,No
+Jebel Akhdar,2024,May,Organic,92.61,No
+Jebel Akhdar,2024,May,Paper,61.74,Yes
+Jebel Akhdar,2024,May,Glass,46.31,Yes
+Jebel Akhdar,2024,May,Metal,38.59,Yes
+Jebel Akhdar,2024,May,Electronic,23.15,Yes
+Jebel Akhdar,2024,Jun,Plastic,84.44,Yes
+Jebel Akhdar,2024,Jun,Organic,63.33,No
+Jebel Akhdar,2024,Jun,Paper,42.22,Yes
+Jebel Akhdar,2024,Jun,Glass,31.66,Yes
+Jebel Akhdar,2024,Jun,Metal,26.39,Yes
+Jebel Akhdar,2024,Jun,Electronic,15.83,Yes
+Jebel Akhdar,2024,Jul,Plastic,62.47,Yes
+Jebel Akhdar,2024,Jul,Organic,46.86,No
+Jebel Akhdar,2024,Jul,Paper,31.24,No
+Jebel Akhdar,2024,Jul,Glass,23.43,Yes
+Jebel Akhdar,2024,Jul,Metal,19.52,Yes
+Jebel Akhdar,2024,Jul,Electronic,11.71,Yes
+Jebel Akhdar,2024,Aug,Plastic,100.53,No
+Jebel Akhdar,2024,Aug,Organic,75.4,No
+Jebel Akhdar,2024,Aug,Paper,50.27,Yes
+Jebel Akhdar,2024,Aug,Glass,37.7,No
+Jebel Akhdar,2024,Aug,Metal,31.42,Yes
+Jebel Akhdar,2024,Aug,Electronic,18.85,Yes
+Jebel Akhdar,2024,Sep,Plastic,92.07,Yes
+Jebel Akhdar,2024,Sep,Organic,69.05,No
+Jebel Akhdar,2024,Sep,Paper,46.03,Yes
+Jebel Akhdar,2024,Sep,Glass,34.53,No
+Jebel Akhdar,2024,Sep,Metal,28.77,Yes
+Jebel Akhdar,2024,Sep,Electronic,17.26,No
+Jebel Akhdar,2024,Oct,Plastic,99.99,No
+Jebel Akhdar,2024,Oct,Organic,74.99,No
+Jebel Akhdar,2024,Oct,Paper,50.0,No
+Jebel Akhdar,2024,Oct,Glass,37.5,Yes
+Jebel Akhdar,2024,Oct,Metal,31.25,Yes
+Jebel Akhdar,2024,Oct,Electronic,18.75,No
+Jebel Akhdar,2024,Nov,Plastic,102.96,Yes
+Jebel Akhdar,2024,Nov,Organic,77.22,No
+Jebel Akhdar,2024,Nov,Paper,51.48,Yes
+Jebel Akhdar,2024,Nov,Glass,38.61,Yes
+Jebel Akhdar,2024,Nov,Metal,32.17,Yes
+Jebel Akhdar,2024,Nov,Electronic,19.3,No
+Jebel Akhdar,2024,Dec,Plastic,88.22,No
+Jebel Akhdar,2024,Dec,Organic,66.17,No
+Jebel Akhdar,2024,Dec,Paper,44.11,Yes
+Jebel Akhdar,2024,Dec,Glass,33.08,No
+Jebel Akhdar,2024,Dec,Metal,27.57,No
+Jebel Akhdar,2024,Dec,Electronic,16.54,Yes
+Jebel Akhdar,2025,Jan,Plastic,82.75,No
+Jebel Akhdar,2025,Jan,Organic,62.06,No
+Jebel Akhdar,2025,Jan,Paper,41.38,Yes
+Jebel Akhdar,2025,Jan,Glass,31.03,Yes
+Jebel Akhdar,2025,Jan,Metal,25.86,Yes
+Jebel Akhdar,2025,Jan,Electronic,15.52,Yes
+Jebel Akhdar,2025,Feb,Plastic,70.55,Yes
+Jebel Akhdar,2025,Feb,Organic,52.91,No
+Jebel Akhdar,2025,Feb,Paper,35.27,No
+Jebel Akhdar,2025,Feb,Glass,26.46,Yes
+Jebel Akhdar,2025,Feb,Metal,22.05,Yes
+Jebel Akhdar,2025,Feb,Electronic,13.23,Yes
+Jebel Akhdar,2025,Mar,Plastic,117.17,Yes
+Jebel Akhdar,2025,Mar,Organic,87.88,No
+Jebel Akhdar,2025,Mar,Paper,58.58,Yes
+Jebel Akhdar,2025,Mar,Glass,43.94,No
+Jebel Akhdar,2025,Mar,Metal,36.62,Yes
+Jebel Akhdar,2025,Mar,Electronic,21.97,No
+Jebel Akhdar,2025,Apr,Plastic,113.19,Yes
+Jebel Akhdar,2025,Apr,Organic,84.89,No
+Jebel Akhdar,2025,Apr,Paper,56.59,Yes
+Jebel Akhdar,2025,Apr,Glass,42.45,No
+Jebel Akhdar,2025,Apr,Metal,35.37,No
+Jebel Akhdar,2025,Apr,Electronic,21.22,Yes
+Jebel Akhdar,2025,May,Plastic,142.6,No
+Jebel Akhdar,2025,May,Organic,106.95,No
+Jebel Akhdar,2025,May,Paper,71.3,No
+Jebel Akhdar,2025,May,Glass,53.47,Yes
+Jebel Akhdar,2025,May,Metal,44.56,Yes
+Jebel Akhdar,2025,May,Electronic,26.74,Yes
+Jebel Akhdar,2025,Jun,Plastic,123.64,Yes
+Jebel Akhdar,2025,Jun,Organic,92.73,No
+Jebel Akhdar,2025,Jun,Paper,61.82,No
+Jebel Akhdar,2025,Jun,Glass,46.36,Yes
+Jebel Akhdar,2025,Jun,Metal,38.64,No
+Jebel Akhdar,2025,Jun,Electronic,23.18,No
+Jebel Akhdar,2025,Jul,Plastic,79.67,Yes
+Jebel Akhdar,2025,Jul,Organic,59.75,No
+Jebel Akhdar,2025,Jul,Paper,39.83,Yes
+Jebel Akhdar,2025,Jul,Glass,29.87,Yes
+Jebel Akhdar,2025,Jul,Metal,24.9,Yes
+Jebel Akhdar,2025,Jul,Electronic,14.94,No
+Jebel Akhdar,2025,Aug,Plastic,87.97,Yes
+Jebel Akhdar,2025,Aug,Organic,65.98,No
+Jebel Akhdar,2025,Aug,Paper,43.98,Yes
+Jebel Akhdar,2025,Aug,Glass,32.99,No
+Jebel Akhdar,2025,Aug,Metal,27.49,No
+Jebel Akhdar,2025,Aug,Electronic,16.49,Yes
+Jebel Akhdar,2025,Sep,Plastic,116.39,No
+Jebel Akhdar,2025,Sep,Organic,87.29,No
+Jebel Akhdar,2025,Sep,Paper,58.19,Yes
+Jebel Akhdar,2025,Sep,Glass,43.65,Yes
+Jebel Akhdar,2025,Sep,Metal,36.37,Yes
+Jebel Akhdar,2025,Sep,Electronic,21.82,No
+Jebel Akhdar,2025,Oct,Plastic,110.27,No
+Jebel Akhdar,2025,Oct,Organic,82.7,No
+Jebel Akhdar,2025,Oct,Paper,55.13,No
+Jebel Akhdar,2025,Oct,Glass,41.35,Yes
+Jebel Akhdar,2025,Oct,Metal,34.46,Yes
+Jebel Akhdar,2025,Oct,Electronic,20.68,No
+Jebel Akhdar,2025,Nov,Plastic,96.01,Yes
+Jebel Akhdar,2025,Nov,Organic,72.01,No
+Jebel Akhdar,2025,Nov,Paper,48.0,No
+Jebel Akhdar,2025,Nov,Glass,36.0,Yes
+Jebel Akhdar,2025,Nov,Metal,30.0,Yes
+Jebel Akhdar,2025,Nov,Electronic,18.0,No
+Jebel Akhdar,2025,Dec,Plastic,80.39,No
+Jebel Akhdar,2025,Dec,Organic,60.29,No
+Jebel Akhdar,2025,Dec,Paper,40.2,Yes
+Jebel Akhdar,2025,Dec,Glass,30.15,Yes
+Jebel Akhdar,2025,Dec,Metal,25.12,No
+Jebel Akhdar,2025,Dec,Electronic,15.07,Yes
+Daymaniyat Islands,2024,Jan,Plastic,45.56,Yes
+Daymaniyat Islands,2024,Jan,Organic,34.17,No
+Daymaniyat Islands,2024,Jan,Paper,22.78,Yes
+Daymaniyat Islands,2024,Jan,Glass,17.09,No
+Daymaniyat Islands,2024,Jan,Metal,14.24,No
+Daymaniyat Islands,2024,Jan,Electronic,8.54,Yes
+Daymaniyat Islands,2024,Feb,Plastic,57.17,Yes
+Daymaniyat Islands,2024,Feb,Organic,42.88,No
+Daymaniyat Islands,2024,Feb,Paper,28.59,Yes
+Daymaniyat Islands,2024,Feb,Glass,21.44,Yes
+Daymaniyat Islands,2024,Feb,Metal,17.87,Yes
+Daymaniyat Islands,2024,Feb,Electronic,10.72,Yes
+Daymaniyat Islands,2024,Mar,Plastic,88.34,Yes
+Daymaniyat Islands,2024,Mar,Organic,66.26,No
+Daymaniyat Islands,2024,Mar,Paper,44.17,Yes
+Daymaniyat Islands,2024,Mar,Glass,33.13,Yes
+Daymaniyat Islands,2024,Mar,Metal,27.61,Yes
+Daymaniyat Islands,2024,Mar,Electronic,16.56,Yes
+Daymaniyat Islands,2024,Apr,Plastic,107.24,Yes
+Daymaniyat Islands,2024,Apr,Organic,80.43,No
+Daymaniyat Islands,2024,Apr,Paper,53.62,Yes
+Daymaniyat Islands,2024,Apr,Glass,40.22,No
+Daymaniyat Islands,2024,Apr,Metal,33.51,No
+Daymaniyat Islands,2024,Apr,Electronic,20.11,Yes
+Daymaniyat Islands,2024,May,Plastic,120.77,Yes
+Daymaniyat Islands,2024,May,Organic,90.57,No
+Daymaniyat Islands,2024,May,Paper,60.38,Yes
+Daymaniyat Islands,2024,May,Glass,45.29,No
+Daymaniyat Islands,2024,May,Metal,37.74,No
+Daymaniyat Islands,2024,May,Electronic,22.64,No
+Daymaniyat Islands,2024,Jun,Plastic,76.06,No
+Daymaniyat Islands,2024,Jun,Organic,57.05,No
+Daymaniyat Islands,2024,Jun,Paper,38.03,Yes
+Daymaniyat Islands,2024,Jun,Glass,28.52,No
+Daymaniyat Islands,2024,Jun,Metal,23.77,No
+Daymaniyat Islands,2024,Jun,Electronic,14.26,Yes
+Daymaniyat Islands,2024,Jul,Plastic,71.85,No
+Daymaniyat Islands,2024,Jul,Organic,53.89,No
+Daymaniyat Islands,2024,Jul,Paper,35.92,Yes
+Daymaniyat Islands,2024,Jul,Glass,26.94,Yes
+Daymaniyat Islands,2024,Jul,Metal,22.45,Yes
+Daymaniyat Islands,2024,Jul,Electronic,13.47,No
+Daymaniyat Islands,2024,Aug,Plastic,66.66,Yes
+Daymaniyat Islands,2024,Aug,Organic,49.99,No
+Daymaniyat Islands,2024,Aug,Paper,33.33,Yes
+Daymaniyat Islands,2024,Aug,Glass,25.0,Yes
+Daymaniyat Islands,2024,Aug,Metal,20.83,Yes
+Daymaniyat Islands,2024,Aug,Electronic,12.5,Yes
+Daymaniyat Islands,2024,Sep,Plastic,77.84,No
+Daymaniyat Islands,2024,Sep,Organic,58.38,No
+Daymaniyat Islands,2024,Sep,Paper,38.92,Yes
+Daymaniyat Islands,2024,Sep,Glass,29.19,Yes
+Daymaniyat Islands,2024,Sep,Metal,24.32,Yes
+Daymaniyat Islands,2024,Sep,Electronic,14.59,Yes
+Daymaniyat Islands,2024,Oct,Plastic,99.11,Yes
+Daymaniyat Islands,2024,Oct,Organic,74.34,No
+Daymaniyat Islands,2024,Oct,Paper,49.56,Yes
+Daymaniyat Islands,2024,Oct,Glass,37.17,Yes
+Daymaniyat Islands,2024,Oct,Metal,30.97,No
+Daymaniyat Islands,2024,Oct,Electronic,18.58,No
+Daymaniyat Islands,2024,Nov,Plastic,73.37,No
+Daymaniyat Islands,2024,Nov,Organic,55.03,No
+Daymaniyat Islands,2024,Nov,Paper,36.68,No
+Daymaniyat Islands,2024,Nov,Glass,27.51,Yes
+Daymaniyat Islands,2024,Nov,Metal,22.93,Yes
+Daymaniyat Islands,2024,Nov,Electronic,13.76,No
+Daymaniyat Islands,2024,Dec,Plastic,55.68,No
+Daymaniyat Islands,2024,Dec,Organic,41.76,No
+Daymaniyat Islands,2024,Dec,Paper,27.84,Yes
+Daymaniyat Islands,2024,Dec,Glass,20.88,No
+Daymaniyat Islands,2024,Dec,Metal,17.4,Yes
+Daymaniyat Islands,2024,Dec,Electronic,10.44,Yes
+Daymaniyat Islands,2025,Jan,Plastic,46.74,Yes
+Daymaniyat Islands,2025,Jan,Organic,35.05,No
+Daymaniyat Islands,2025,Jan,Paper,23.37,No
+Daymaniyat Islands,2025,Jan,Glass,17.53,Yes
+Daymaniyat Islands,2025,Jan,Metal,14.61,No
+Daymaniyat Islands,2025,Jan,Electronic,8.76,Yes
+Daymaniyat Islands,2025,Feb,Plastic,55.8,No
+Daymaniyat Islands,2025,Feb,Organic,41.85,No
+Daymaniyat Islands,2025,Feb,Paper,27.9,Yes
+Daymaniyat Islands,2025,Feb,Glass,20.93,Yes
+Daymaniyat Islands,2025,Feb,Metal,17.44,Yes
+Daymaniyat Islands,2025,Feb,Electronic,10.46,Yes
+Daymaniyat Islands,2025,Mar,Plastic,71.53,No
+Daymaniyat Islands,2025,Mar,Organic,53.64,No
+Daymaniyat Islands,2025,Mar,Paper,35.76,No
+Daymaniyat Islands,2025,Mar,Glass,26.82,Yes
+Daymaniyat Islands,2025,Mar,Metal,22.35,Yes
+Daymaniyat Islands,2025,Mar,Electronic,13.41,No
+Daymaniyat Islands,2025,Apr,Plastic,109.98,Yes
+Daymaniyat Islands,2025,Apr,Organic,82.48,No
+Daymaniyat Islands,2025,Apr,Paper,54.99,Yes
+Daymaniyat Islands,2025,Apr,Glass,41.24,Yes
+Daymaniyat Islands,2025,Apr,Metal,34.37,Yes
+Daymaniyat Islands,2025,Apr,Electronic,20.62,No
+Daymaniyat Islands,2025,May,Plastic,93.76,No
+Daymaniyat Islands,2025,May,Organic,70.32,No
+Daymaniyat Islands,2025,May,Paper,46.88,No
+Daymaniyat Islands,2025,May,Glass,35.16,Yes
+Daymaniyat Islands,2025,May,Metal,29.3,Yes
+Daymaniyat Islands,2025,May,Electronic,17.58,No
+Daymaniyat Islands,2025,Jun,Plastic,100.17,Yes
+Daymaniyat Islands,2025,Jun,Organic,75.13,No
+Daymaniyat Islands,2025,Jun,Paper,50.08,No
+Daymaniyat Islands,2025,Jun,Glass,37.56,Yes
+Daymaniyat Islands,2025,Jun,Metal,31.3,Yes
+Daymaniyat Islands,2025,Jun,Electronic,18.78,No
+Daymaniyat Islands,2025,Jul,Plastic,77.48,Yes
+Daymaniyat Islands,2025,Jul,Organic,58.11,No
+Daymaniyat Islands,2025,Jul,Paper,38.74,No
+Daymaniyat Islands,2025,Jul,Glass,29.06,No
+Daymaniyat Islands,2025,Jul,Metal,24.21,No
+Daymaniyat Islands,2025,Jul,Electronic,14.53,Yes
+Daymaniyat Islands,2025,Aug,Plastic,85.9,Yes
+Daymaniyat Islands,2025,Aug,Organic,64.42,No
+Daymaniyat Islands,2025,Aug,Paper,42.95,Yes
+Daymaniyat Islands,2025,Aug,Glass,32.21,No
+Daymaniyat Islands,2025,Aug,Metal,26.84,Yes
+Daymaniyat Islands,2025,Aug,Electronic,16.11,Yes
+Daymaniyat Islands,2025,Sep,Plastic,72.89,Yes
+Daymaniyat Islands,2025,Sep,Organic,54.67,No
+Daymaniyat Islands,2025,Sep,Paper,36.45,Yes
+Daymaniyat Islands,2025,Sep,Glass,27.33,Yes
+Daymaniyat Islands,2025,Sep,Metal,22.78,No
+Daymaniyat Islands,2025,Sep,Electronic,13.67,Yes
+Daymaniyat Islands,2025,Oct,Plastic,120.44,No
+Daymaniyat Islands,2025,Oct,Organic,90.33,No
+Daymaniyat Islands,2025,Oct,Paper,60.22,Yes
+Daymaniyat Islands,2025,Oct,Glass,45.16,Yes
+Daymaniyat Islands,2025,Oct,Metal,37.64,Yes
+Daymaniyat Islands,2025,Oct,Electronic,22.58,No
+Daymaniyat Islands,2025,Nov,Plastic,96.72,Yes
+Daymaniyat Islands,2025,Nov,Organic,72.54,No
+Daymaniyat Islands,2025,Nov,Paper,48.36,No
+Daymaniyat Islands,2025,Nov,Glass,36.27,Yes
+Daymaniyat Islands,2025,Nov,Metal,30.22,Yes
+Daymaniyat Islands,2025,Nov,Electronic,18.13,Yes
+Daymaniyat Islands,2025,Dec,Plastic,72.13,Yes
+Daymaniyat Islands,2025,Dec,Organic,54.1,No
+Daymaniyat Islands,2025,Dec,Paper,36.07,Yes
+Daymaniyat Islands,2025,Dec,Glass,27.05,Yes
+Daymaniyat Islands,2025,Dec,Metal,22.54,No
+Daymaniyat Islands,2025,Dec,Electronic,13.52,Yes
+Ras Al Jinz,2024,Jan,Plastic,63.71,Yes
+Ras Al Jinz,2024,Jan,Organic,47.78,No
+Ras Al Jinz,2024,Jan,Paper,31.85,Yes
+Ras Al Jinz,2024,Jan,Glass,23.89,Yes
+Ras Al Jinz,2024,Jan,Metal,19.91,No
+Ras Al Jinz,2024,Jan,Electronic,11.95,Yes
+Ras Al Jinz,2024,Feb,Plastic,75.63,No
+Ras Al Jinz,2024,Feb,Organic,56.72,No
+Ras Al Jinz,2024,Feb,Paper,37.81,Yes
+Ras Al Jinz,2024,Feb,Glass,28.36,No
+Ras Al Jinz,2024,Feb,Metal,23.63,Yes
+Ras Al Jinz,2024,Feb,Electronic,14.18,Yes
+Ras Al Jinz,2024,Mar,Plastic,80.31,No
+Ras Al Jinz,2024,Mar,Organic,60.23,No
+Ras Al Jinz,2024,Mar,Paper,40.15,Yes
+Ras Al Jinz,2024,Mar,Glass,30.11,No
+Ras Al Jinz,2024,Mar,Metal,25.1,No
+Ras Al Jinz,2024,Mar,Electronic,15.06,Yes
+Ras Al Jinz,2024,Apr,Plastic,94.13,Yes
+Ras Al Jinz,2024,Apr,Organic,70.6,No
+Ras Al Jinz,2024,Apr,Paper,47.07,Yes
+Ras Al Jinz,2024,Apr,Glass,35.3,No
+Ras Al Jinz,2024,Apr,Metal,29.42,No
+Ras Al Jinz,2024,Apr,Electronic,17.65,Yes
+Ras Al Jinz,2024,May,Plastic,101.99,Yes
+Ras Al Jinz,2024,May,Organic,76.49,No
+Ras Al Jinz,2024,May,Paper,50.99,Yes
+Ras Al Jinz,2024,May,Glass,38.24,Yes
+Ras Al Jinz,2024,May,Metal,31.87,Yes
+Ras Al Jinz,2024,May,Electronic,19.12,Yes
+Ras Al Jinz,2024,Jun,Plastic,90.36,Yes
+Ras Al Jinz,2024,Jun,Organic,67.77,No
+Ras Al Jinz,2024,Jun,Paper,45.18,No
+Ras Al Jinz,2024,Jun,Glass,33.89,No
+Ras Al Jinz,2024,Jun,Metal,28.24,Yes
+Ras Al Jinz,2024,Jun,Electronic,16.94,No
+Ras Al Jinz,2024,Jul,Plastic,72.34,Yes
+Ras Al Jinz,2024,Jul,Organic,54.25,No
+Ras Al Jinz,2024,Jul,Paper,36.17,Yes
+Ras Al Jinz,2024,Jul,Glass,27.13,Yes
+Ras Al Jinz,2024,Jul,Metal,22.61,Yes
+Ras Al Jinz,2024,Jul,Electronic,13.56,No
+Ras Al Jinz,2024,Aug,Plastic,81.8,No
+Ras Al Jinz,2024,Aug,Organic,61.35,No
+Ras Al Jinz,2024,Aug,Paper,40.9,No
+Ras Al Jinz,2024,Aug,Glass,30.67,No
+Ras Al Jinz,2024,Aug,Metal,25.56,No
+Ras Al Jinz,2024,Aug,Electronic,15.34,No
+Ras Al Jinz,2024,Sep,Plastic,98.74,Yes
+Ras Al Jinz,2024,Sep,Organic,74.05,No
+Ras Al Jinz,2024,Sep,Paper,49.37,No
+Ras Al Jinz,2024,Sep,Glass,37.03,No
+Ras Al Jinz,2024,Sep,Metal,30.86,Yes
+Ras Al Jinz,2024,Sep,Electronic,18.51,Yes
+Ras Al Jinz,2024,Oct,Plastic,135.14,Yes
+Ras Al Jinz,2024,Oct,Organic,101.35,No
+Ras Al Jinz,2024,Oct,Paper,67.57,No
+Ras Al Jinz,2024,Oct,Glass,50.68,No
+Ras Al Jinz,2024,Oct,Metal,42.23,No
+Ras Al Jinz,2024,Oct,Electronic,25.34,No
+Ras Al Jinz,2024,Nov,Plastic,74.87,No
+Ras Al Jinz,2024,Nov,Organic,56.16,No
+Ras Al Jinz,2024,Nov,Paper,37.44,Yes
+Ras Al Jinz,2024,Nov,Glass,28.08,No
+Ras Al Jinz,2024,Nov,Metal,23.4,Yes
+Ras Al Jinz,2024,Nov,Electronic,14.04,Yes
+Ras Al Jinz,2024,Dec,Plastic,73.92,No
+Ras Al Jinz,2024,Dec,Organic,55.44,No
+Ras Al Jinz,2024,Dec,Paper,36.96,Yes
+Ras Al Jinz,2024,Dec,Glass,27.72,Yes
+Ras Al Jinz,2024,Dec,Metal,23.1,Yes
+Ras Al Jinz,2024,Dec,Electronic,13.86,Yes
+Ras Al Jinz,2025,Jan,Plastic,62.84,Yes
+Ras Al Jinz,2025,Jan,Organic,47.13,No
+Ras Al Jinz,2025,Jan,Paper,31.42,No
+Ras Al Jinz,2025,Jan,Glass,23.57,No
+Ras Al Jinz,2025,Jan,Metal,19.64,Yes
+Ras Al Jinz,2025,Jan,Electronic,11.78,Yes
+Ras Al Jinz,2025,Feb,Plastic,80.43,Yes
+Ras Al Jinz,2025,Feb,Organic,60.32,No
+Ras Al Jinz,2025,Feb,Paper,40.22,No
+Ras Al Jinz,2025,Feb,Glass,30.16,Yes
+Ras Al Jinz,2025,Feb,Metal,25.13,No
+Ras Al Jinz,2025,Feb,Electronic,15.08,No
+Ras Al Jinz,2025,Mar,Plastic,99.02,No
+Ras Al Jinz,2025,Mar,Organic,74.26,No
+Ras Al Jinz,2025,Mar,Paper,49.51,Yes
+Ras Al Jinz,2025,Mar,Glass,37.13,No
+Ras Al Jinz,2025,Mar,Metal,30.94,Yes
+Ras Al Jinz,2025,Mar,Electronic,18.57,Yes
+Ras Al Jinz,2025,Apr,Plastic,128.34,No
+Ras Al Jinz,2025,Apr,Organic,96.26,No
+Ras Al Jinz,2025,Apr,Paper,64.17,Yes
+Ras Al Jinz,2025,Apr,Glass,48.13,Yes
+Ras Al Jinz,2025,Apr,Metal,40.11,Yes
+Ras Al Jinz,2025,Apr,Electronic,24.06,Yes
+Ras Al Jinz,2025,May,Plastic,156.72,No
+Ras Al Jinz,2025,May,Organic,117.54,No
+Ras Al Jinz,2025,May,Paper,78.36,Yes
+Ras Al Jinz,2025,May,Glass,58.77,Yes
+Ras Al Jinz,2025,May,Metal,48.97,Yes
+Ras Al Jinz,2025,May,Electronic,29.38,Yes
+Ras Al Jinz,2025,Jun,Plastic,79.55,No
+Ras Al Jinz,2025,Jun,Organic,59.66,No
+Ras Al Jinz,2025,Jun,Paper,39.77,Yes
+Ras Al Jinz,2025,Jun,Glass,29.83,No
+Ras Al Jinz,2025,Jun,Metal,24.86,No
+Ras Al Jinz,2025,Jun,Electronic,14.92,No
+Ras Al Jinz,2025,Jul,Plastic,55.28,Yes
+Ras Al Jinz,2025,Jul,Organic,41.46,No
+Ras Al Jinz,2025,Jul,Paper,27.64,Yes
+Ras Al Jinz,2025,Jul,Glass,20.73,No
+Ras Al Jinz,2025,Jul,Metal,17.27,No
+Ras Al Jinz,2025,Jul,Electronic,10.36,Yes
+Ras Al Jinz,2025,Aug,Plastic,92.55,Yes
+Ras Al Jinz,2025,Aug,Organic,69.41,No
+Ras Al Jinz,2025,Aug,Paper,46.27,Yes
+Ras Al Jinz,2025,Aug,Glass,34.7,Yes
+Ras Al Jinz,2025,Aug,Metal,28.92,Yes
+Ras Al Jinz,2025,Aug,Electronic,17.35,Yes
+Ras Al Jinz,2025,Sep,Plastic,116.35,Yes
+Ras Al Jinz,2025,Sep,Organic,87.26,No
+Ras Al Jinz,2025,Sep,Paper,58.18,Yes
+Ras Al Jinz,2025,Sep,Glass,43.63,Yes
+Ras Al Jinz,2025,Sep,Metal,36.36,Yes
+Ras Al Jinz,2025,Sep,Electronic,21.82,Yes
+Ras Al Jinz,2025,Oct,Plastic,139.82,No
+Ras Al Jinz,2025,Oct,Organic,104.87,No
+Ras Al Jinz,2025,Oct,Paper,69.91,No
+Ras Al Jinz,2025,Oct,Glass,52.43,No
+Ras Al Jinz,2025,Oct,Metal,43.69,Yes
+Ras Al Jinz,2025,Oct,Electronic,26.22,Yes
+Ras Al Jinz,2025,Nov,Plastic,80.77,No
+Ras Al Jinz,2025,Nov,Organic,60.58,No
+Ras Al Jinz,2025,Nov,Paper,40.39,Yes
+Ras Al Jinz,2025,Nov,Glass,30.29,Yes
+Ras Al Jinz,2025,Nov,Metal,25.24,Yes
+Ras Al Jinz,2025,Nov,Electronic,15.14,Yes
+Ras Al Jinz,2025,Dec,Plastic,68.14,No
+Ras Al Jinz,2025,Dec,Organic,51.1,No
+Ras Al Jinz,2025,Dec,Paper,34.07,No
+Ras Al Jinz,2025,Dec,Glass,25.55,Yes
+Ras Al Jinz,2025,Dec,Metal,21.29,No
+Ras Al Jinz,2025,Dec,Electronic,12.78,No
+Wahiba Sands,2024,Jan,Plastic,58.42,Yes
+Wahiba Sands,2024,Jan,Organic,43.81,No
+Wahiba Sands,2024,Jan,Paper,29.21,Yes
+Wahiba Sands,2024,Jan,Glass,21.91,Yes
+Wahiba Sands,2024,Jan,Metal,18.26,Yes
+Wahiba Sands,2024,Jan,Electronic,10.95,Yes
+Wahiba Sands,2024,Feb,Plastic,83.75,No
+Wahiba Sands,2024,Feb,Organic,62.81,No
+Wahiba Sands,2024,Feb,Paper,41.87,No
+Wahiba Sands,2024,Feb,Glass,31.41,Yes
+Wahiba Sands,2024,Feb,Metal,26.17,Yes
+Wahiba Sands,2024,Feb,Electronic,15.7,Yes
+Wahiba Sands,2024,Mar,Plastic,124.04,No
+Wahiba Sands,2024,Mar,Organic,93.03,No
+Wahiba Sands,2024,Mar,Paper,62.02,Yes
+Wahiba Sands,2024,Mar,Glass,46.52,Yes
+Wahiba Sands,2024,Mar,Metal,38.76,Yes
+Wahiba Sands,2024,Mar,Electronic,23.26,No
+Wahiba Sands,2024,Apr,Plastic,115.67,No
+Wahiba Sands,2024,Apr,Organic,86.75,No
+Wahiba Sands,2024,Apr,Paper,57.83,Yes
+Wahiba Sands,2024,Apr,Glass,43.38,Yes
+Wahiba Sands,2024,Apr,Metal,36.15,No
+Wahiba Sands,2024,Apr,Electronic,21.69,Yes
+Wahiba Sands,2024,May,Plastic,119.48,Yes
+Wahiba Sands,2024,May,Organic,89.61,No
+Wahiba Sands,2024,May,Paper,59.74,Yes
+Wahiba Sands,2024,May,Glass,44.81,Yes
+Wahiba Sands,2024,May,Metal,37.34,Yes
+Wahiba Sands,2024,May,Electronic,22.4,No
+Wahiba Sands,2024,Jun,Plastic,98.79,Yes
+Wahiba Sands,2024,Jun,Organic,74.09,No
+Wahiba Sands,2024,Jun,Paper,49.39,Yes
+Wahiba Sands,2024,Jun,Glass,37.05,Yes
+Wahiba Sands,2024,Jun,Metal,30.87,Yes
+Wahiba Sands,2024,Jun,Electronic,18.52,Yes
+Wahiba Sands,2024,Jul,Plastic,86.44,Yes
+Wahiba Sands,2024,Jul,Organic,64.83,No
+Wahiba Sands,2024,Jul,Paper,43.22,No
+Wahiba Sands,2024,Jul,Glass,32.41,Yes
+Wahiba Sands,2024,Jul,Metal,27.01,Yes
+Wahiba Sands,2024,Jul,Electronic,16.21,Yes
+Wahiba Sands,2024,Aug,Plastic,100.67,No
+Wahiba Sands,2024,Aug,Organic,75.5,No
+Wahiba Sands,2024,Aug,Paper,50.33,Yes
+Wahiba Sands,2024,Aug,Glass,37.75,Yes
+Wahiba Sands,2024,Aug,Metal,31.46,Yes
+Wahiba Sands,2024,Aug,Electronic,18.88,Yes
+Wahiba Sands,2024,Sep,Plastic,87.85,Yes
+Wahiba Sands,2024,Sep,Organic,65.89,No
+Wahiba Sands,2024,Sep,Paper,43.93,Yes
+Wahiba Sands,2024,Sep,Glass,32.94,No
+Wahiba Sands,2024,Sep,Metal,27.45,No
+Wahiba Sands,2024,Sep,Electronic,16.47,Yes
+Wahiba Sands,2024,Oct,Plastic,135.78,No
+Wahiba Sands,2024,Oct,Organic,101.84,No
+Wahiba Sands,2024,Oct,Paper,67.89,Yes
+Wahiba Sands,2024,Oct,Glass,50.92,Yes
+Wahiba Sands,2024,Oct,Metal,42.43,Yes
+Wahiba Sands,2024,Oct,Electronic,25.46,No
+Wahiba Sands,2024,Nov,Plastic,113.64,Yes
+Wahiba Sands,2024,Nov,Organic,85.23,No
+Wahiba Sands,2024,Nov,Paper,56.82,Yes
+Wahiba Sands,2024,Nov,Glass,42.62,Yes
+Wahiba Sands,2024,Nov,Metal,35.51,No
+Wahiba Sands,2024,Nov,Electronic,21.31,Yes
+Wahiba Sands,2024,Dec,Plastic,91.43,No
+Wahiba Sands,2024,Dec,Organic,68.57,No
+Wahiba Sands,2024,Dec,Paper,45.72,Yes
+Wahiba Sands,2024,Dec,Glass,34.29,Yes
+Wahiba Sands,2024,Dec,Metal,28.57,Yes
+Wahiba Sands,2024,Dec,Electronic,17.14,Yes
+Wahiba Sands,2025,Jan,Plastic,88.53,Yes
+Wahiba Sands,2025,Jan,Organic,66.4,No
+Wahiba Sands,2025,Jan,Paper,44.27,No
+Wahiba Sands,2025,Jan,Glass,33.2,Yes
+Wahiba Sands,2025,Jan,Metal,27.67,Yes
+Wahiba Sands,2025,Jan,Electronic,16.6,Yes
+Wahiba Sands,2025,Feb,Plastic,87.89,Yes
+Wahiba Sands,2025,Feb,Organic,65.92,No
+Wahiba Sands,2025,Feb,Paper,43.95,No
+Wahiba Sands,2025,Feb,Glass,32.96,No
+Wahiba Sands,2025,Feb,Metal,27.47,Yes
+Wahiba Sands,2025,Feb,Electronic,16.48,Yes
+Wahiba Sands,2025,Mar,Plastic,109.1,No
+Wahiba Sands,2025,Mar,Organic,81.83,No
+Wahiba Sands,2025,Mar,Paper,54.55,Yes
+Wahiba Sands,2025,Mar,Glass,40.91,No
+Wahiba Sands,2025,Mar,Metal,34.09,Yes
+Wahiba Sands,2025,Mar,Electronic,20.46,Yes
+Wahiba Sands,2025,Apr,Plastic,123.06,No
+Wahiba Sands,2025,Apr,Organic,92.3,No
+Wahiba Sands,2025,Apr,Paper,61.53,No
+Wahiba Sands,2025,Apr,Glass,46.15,Yes
+Wahiba Sands,2025,Apr,Metal,38.46,Yes
+Wahiba Sands,2025,Apr,Electronic,23.07,No
+Wahiba Sands,2025,May,Plastic,174.41,No
+Wahiba Sands,2025,May,Organic,130.81,No
+Wahiba Sands,2025,May,Paper,87.21,Yes
+Wahiba Sands,2025,May,Glass,65.4,Yes
+Wahiba Sands,2025,May,Metal,54.5,Yes
+Wahiba Sands,2025,May,Electronic,32.7,Yes
+Wahiba Sands,2025,Jun,Plastic,118.65,Yes
+Wahiba Sands,2025,Jun,Organic,88.98,No
+Wahiba Sands,2025,Jun,Paper,59.32,Yes
+Wahiba Sands,2025,Jun,Glass,44.49,Yes
+Wahiba Sands,2025,Jun,Metal,37.08,No
+Wahiba Sands,2025,Jun,Electronic,22.25,Yes
+Wahiba Sands,2025,Jul,Plastic,98.08,Yes
+Wahiba Sands,2025,Jul,Organic,73.56,No
+Wahiba Sands,2025,Jul,Paper,49.04,Yes
+Wahiba Sands,2025,Jul,Glass,36.78,Yes
+Wahiba Sands,2025,Jul,Metal,30.65,Yes
+Wahiba Sands,2025,Jul,Electronic,18.39,Yes
+Wahiba Sands,2025,Aug,Plastic,111.2,Yes
+Wahiba Sands,2025,Aug,Organic,83.4,No
+Wahiba Sands,2025,Aug,Paper,55.6,Yes
+Wahiba Sands,2025,Aug,Glass,41.7,No
+Wahiba Sands,2025,Aug,Metal,34.75,Yes
+Wahiba Sands,2025,Aug,Electronic,20.85,Yes
+Wahiba Sands,2025,Sep,Plastic,108.02,Yes
+Wahiba Sands,2025,Sep,Organic,81.01,No
+Wahiba Sands,2025,Sep,Paper,54.01,Yes
+Wahiba Sands,2025,Sep,Glass,40.51,Yes
+Wahiba Sands,2025,Sep,Metal,33.76,Yes
+Wahiba Sands,2025,Sep,Electronic,20.25,Yes
+Wahiba Sands,2025,Oct,Plastic,134.28,No
+Wahiba Sands,2025,Oct,Organic,100.71,No
+Wahiba Sands,2025,Oct,Paper,67.14,Yes
+Wahiba Sands,2025,Oct,Glass,50.35,Yes
+Wahiba Sands,2025,Oct,Metal,41.96,Yes
+Wahiba Sands,2025,Oct,Electronic,25.18,No
+Wahiba Sands,2025,Nov,Plastic,87.69,Yes
+Wahiba Sands,2025,Nov,Organic,65.77,No
+Wahiba Sands,2025,Nov,Paper,43.85,Yes
+Wahiba Sands,2025,Nov,Glass,32.88,Yes
+Wahiba Sands,2025,Nov,Metal,27.4,Yes
+Wahiba Sands,2025,Nov,Electronic,16.44,Yes
+Wahiba Sands,2025,Dec,Plastic,61.5,Yes
+Wahiba Sands,2025,Dec,Organic,46.13,No
+Wahiba Sands,2025,Dec,Paper,30.75,Yes
+Wahiba Sands,2025,Dec,Glass,23.06,Yes
+Wahiba Sands,2025,Dec,Metal,19.22,Yes
+Wahiba Sands,2025,Dec,Electronic,11.53,Yes
+Misfat Al Abriyeen,2024,Jan,Plastic,40.19,Yes
+Misfat Al Abriyeen,2024,Jan,Organic,30.14,No
+Misfat Al Abriyeen,2024,Jan,Paper,20.1,No
+Misfat Al Abriyeen,2024,Jan,Glass,15.07,Yes
+Misfat Al Abriyeen,2024,Jan,Metal,12.56,No
+Misfat Al Abriyeen,2024,Jan,Electronic,7.54,Yes
+Misfat Al Abriyeen,2024,Feb,Plastic,57.99,Yes
+Misfat Al Abriyeen,2024,Feb,Organic,43.49,No
+Misfat Al Abriyeen,2024,Feb,Paper,29.0,No
+Misfat Al Abriyeen,2024,Feb,Glass,21.75,No
+Misfat Al Abriyeen,2024,Feb,Metal,18.12,Yes
+Misfat Al Abriyeen,2024,Feb,Electronic,10.87,Yes
+Misfat Al Abriyeen,2024,Mar,Plastic,63.57,Yes
+Misfat Al Abriyeen,2024,Mar,Organic,47.68,No
+Misfat Al Abriyeen,2024,Mar,Paper,31.79,No
+Misfat Al Abriyeen,2024,Mar,Glass,23.84,Yes
+Misfat Al Abriyeen,2024,Mar,Metal,19.87,No
+Misfat Al Abriyeen,2024,Mar,Electronic,11.92,No
+Misfat Al Abriyeen,2024,Apr,Plastic,66.08,Yes
+Misfat Al Abriyeen,2024,Apr,Organic,49.56,No
+Misfat Al Abriyeen,2024,Apr,Paper,33.04,Yes
+Misfat Al Abriyeen,2024,Apr,Glass,24.78,Yes
+Misfat Al Abriyeen,2024,Apr,Metal,20.65,No
+Misfat Al Abriyeen,2024,Apr,Electronic,12.39,Yes
+Misfat Al Abriyeen,2024,May,Plastic,89.51,Yes
+Misfat Al Abriyeen,2024,May,Organic,67.13,No
+Misfat Al Abriyeen,2024,May,Paper,44.75,Yes
+Misfat Al Abriyeen,2024,May,Glass,33.57,Yes
+Misfat Al Abriyeen,2024,May,Metal,27.97,No
+Misfat Al Abriyeen,2024,May,Electronic,16.78,Yes
+Misfat Al Abriyeen,2024,Jun,Plastic,63.88,Yes
+Misfat Al Abriyeen,2024,Jun,Organic,47.91,No
+Misfat Al Abriyeen,2024,Jun,Paper,31.94,Yes
+Misfat Al Abriyeen,2024,Jun,Glass,23.95,No
+Misfat Al Abriyeen,2024,Jun,Metal,19.96,Yes
+Misfat Al Abriyeen,2024,Jun,Electronic,11.98,Yes
+Misfat Al Abriyeen,2024,Jul,Plastic,70.74,No
+Misfat Al Abriyeen,2024,Jul,Organic,53.05,No
+Misfat Al Abriyeen,2024,Jul,Paper,35.37,Yes
+Misfat Al Abriyeen,2024,Jul,Glass,26.53,Yes
+Misfat Al Abriyeen,2024,Jul,Metal,22.11,No
+Misfat Al Abriyeen,2024,Jul,Electronic,13.26,Yes
+Misfat Al Abriyeen,2024,Aug,Plastic,74.11,Yes
+Misfat Al Abriyeen,2024,Aug,Organic,55.59,No
+Misfat Al Abriyeen,2024,Aug,Paper,37.06,No
+Misfat Al Abriyeen,2024,Aug,Glass,27.79,Yes
+Misfat Al Abriyeen,2024,Aug,Metal,23.16,Yes
+Misfat Al Abriyeen,2024,Aug,Electronic,13.9,Yes
+Misfat Al Abriyeen,2024,Sep,Plastic,75.72,Yes
+Misfat Al Abriyeen,2024,Sep,Organic,56.79,No
+Misfat Al Abriyeen,2024,Sep,Paper,37.86,Yes
+Misfat Al Abriyeen,2024,Sep,Glass,28.4,Yes
+Misfat Al Abriyeen,2024,Sep,Metal,23.66,Yes
+Misfat Al Abriyeen,2024,Sep,Electronic,14.2,Yes
+Misfat Al Abriyeen,2024,Oct,Plastic,107.13,Yes
+Misfat Al Abriyeen,2024,Oct,Organic,80.34,No
+Misfat Al Abriyeen,2024,Oct,Paper,53.56,Yes
+Misfat Al Abriyeen,2024,Oct,Glass,40.17,Yes
+Misfat Al Abriyeen,2024,Oct,Metal,33.48,Yes
+Misfat Al Abriyeen,2024,Oct,Electronic,20.09,Yes
+Misfat Al Abriyeen,2024,Nov,Plastic,77.97,No
+Misfat Al Abriyeen,2024,Nov,Organic,58.48,No
+Misfat Al Abriyeen,2024,Nov,Paper,38.98,Yes
+Misfat Al Abriyeen,2024,Nov,Glass,29.24,Yes
+Misfat Al Abriyeen,2024,Nov,Metal,24.37,Yes
+Misfat Al Abriyeen,2024,Nov,Electronic,14.62,No
+Misfat Al Abriyeen,2024,Dec,Plastic,45.98,Yes
+Misfat Al Abriyeen,2024,Dec,Organic,34.48,No
+Misfat Al Abriyeen,2024,Dec,Paper,22.99,No
+Misfat Al Abriyeen,2024,Dec,Glass,17.24,No
+Misfat Al Abriyeen,2024,Dec,Metal,14.37,Yes
+Misfat Al Abriyeen,2024,Dec,Electronic,8.62,Yes
+Misfat Al Abriyeen,2025,Jan,Plastic,57.79,Yes
+Misfat Al Abriyeen,2025,Jan,Organic,43.34,No
+Misfat Al Abriyeen,2025,Jan,Paper,28.89,Yes
+Misfat Al Abriyeen,2025,Jan,Glass,21.67,No
+Misfat Al Abriyeen,2025,Jan,Metal,18.06,Yes
+Misfat Al Abriyeen,2025,Jan,Electronic,10.84,Yes
+Misfat Al Abriyeen,2025,Feb,Plastic,73.34,Yes
+Misfat Al Abriyeen,2025,Feb,Organic,55.0,No
+Misfat Al Abriyeen,2025,Feb,Paper,36.67,No
+Misfat Al Abriyeen,2025,Feb,Glass,27.5,No
+Misfat Al Abriyeen,2025,Feb,Metal,22.92,Yes
+Misfat Al Abriyeen,2025,Feb,Electronic,13.75,No
+Misfat Al Abriyeen,2025,Mar,Plastic,89.41,Yes
+Misfat Al Abriyeen,2025,Mar,Organic,67.06,No
+Misfat Al Abriyeen,2025,Mar,Paper,44.7,Yes
+Misfat Al Abriyeen,2025,Mar,Glass,33.53,Yes
+Misfat Al Abriyeen,2025,Mar,Metal,27.94,Yes
+Misfat Al Abriyeen,2025,Mar,Electronic,16.76,Yes
+Misfat Al Abriyeen,2025,Apr,Plastic,87.77,Yes
+Misfat Al Abriyeen,2025,Apr,Organic,65.82,No
+Misfat Al Abriyeen,2025,Apr,Paper,43.88,No
+Misfat Al Abriyeen,2025,Apr,Glass,32.91,Yes
+Misfat Al Abriyeen,2025,Apr,Metal,27.43,Yes
+Misfat Al Abriyeen,2025,Apr,Electronic,16.46,Yes
+Misfat Al Abriyeen,2025,May,Plastic,114.78,Yes
+Misfat Al Abriyeen,2025,May,Organic,86.09,No
+Misfat Al Abriyeen,2025,May,Paper,57.39,Yes
+Misfat Al Abriyeen,2025,May,Glass,43.04,Yes
+Misfat Al Abriyeen,2025,May,Metal,35.87,No
+Misfat Al Abriyeen,2025,May,Electronic,21.52,No
+Misfat Al Abriyeen,2025,Jun,Plastic,65.24,Yes
+Misfat Al Abriyeen,2025,Jun,Organic,48.93,No
+Misfat Al Abriyeen,2025,Jun,Paper,32.62,Yes
+Misfat Al Abriyeen,2025,Jun,Glass,24.46,Yes
+Misfat Al Abriyeen,2025,Jun,Metal,20.39,No
+Misfat Al Abriyeen,2025,Jun,Electronic,12.23,No
+Misfat Al Abriyeen,2025,Jul,Plastic,77.99,Yes
+Misfat Al Abriyeen,2025,Jul,Organic,58.49,No
+Misfat Al Abriyeen,2025,Jul,Paper,39.0,No
+Misfat Al Abriyeen,2025,Jul,Glass,29.25,Yes
+Misfat Al Abriyeen,2025,Jul,Metal,24.37,No
+Misfat Al Abriyeen,2025,Jul,Electronic,14.62,Yes
+Misfat Al Abriyeen,2025,Aug,Plastic,60.07,Yes
+Misfat Al Abriyeen,2025,Aug,Organic,45.05,No
+Misfat Al Abriyeen,2025,Aug,Paper,30.04,No
+Misfat Al Abriyeen,2025,Aug,Glass,22.53,Yes
+Misfat Al Abriyeen,2025,Aug,Metal,18.77,No
+Misfat Al Abriyeen,2025,Aug,Electronic,11.26,Yes
+Misfat Al Abriyeen,2025,Sep,Plastic,94.77,Yes
+Misfat Al Abriyeen,2025,Sep,Organic,71.07,No
+Misfat Al Abriyeen,2025,Sep,Paper,47.38,Yes
+Misfat Al Abriyeen,2025,Sep,Glass,35.54,Yes
+Misfat Al Abriyeen,2025,Sep,Metal,29.61,Yes
+Misfat Al Abriyeen,2025,Sep,Electronic,17.77,No
+Misfat Al Abriyeen,2025,Oct,Plastic,98.46,No
+Misfat Al Abriyeen,2025,Oct,Organic,73.84,No
+Misfat Al Abriyeen,2025,Oct,Paper,49.23,Yes
+Misfat Al Abriyeen,2025,Oct,Glass,36.92,Yes
+Misfat Al Abriyeen,2025,Oct,Metal,30.77,Yes
+Misfat Al Abriyeen,2025,Oct,Electronic,18.46,No
+Misfat Al Abriyeen,2025,Nov,Plastic,72.98,Yes
+Misfat Al Abriyeen,2025,Nov,Organic,54.73,No
+Misfat Al Abriyeen,2025,Nov,Paper,36.49,Yes
+Misfat Al Abriyeen,2025,Nov,Glass,27.37,Yes
+Misfat Al Abriyeen,2025,Nov,Metal,22.81,No
+Misfat Al Abriyeen,2025,Nov,Electronic,13.68,Yes
+Misfat Al Abriyeen,2025,Dec,Plastic,62.33,Yes
+Misfat Al Abriyeen,2025,Dec,Organic,46.75,No
+Misfat Al Abriyeen,2025,Dec,Paper,31.17,Yes
+Misfat Al Abriyeen,2025,Dec,Glass,23.38,Yes
+Misfat Al Abriyeen,2025,Dec,Metal,19.48,No
+Misfat Al Abriyeen,2025,Dec,Electronic,11.69,No
